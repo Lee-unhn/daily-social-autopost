@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+personal_drafts/
+_rotation_state.json
+*.png
+*.jpg
+*.jpeg
